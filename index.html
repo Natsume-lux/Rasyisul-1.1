@@ -1,0 +1,608 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Website pribadi Rasyisul Hubbi yang berisi tentang diri, hobi, minat, perjalanan, dan hal-hal yang disukai.">
+    <meta name="author" content="Rasyisul Hubbi">
+    <meta name="keywords" content="Rasyisul Hubbi, personal website, website pribadi, Teknik Informatika">
+    <title>Rasyisul Hubbi | Personal Website</title>
+    <link rel="icon" type="image/jpeg" href="img/yuji.jpeg">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+<nav class="navbar">
+
+    <div class="nav-logo">
+        NATSUME.
+    </div>
+
+    <div class="nav-menu">
+
+        <a href="#" class="active">Beranda</a>
+        <a href="#tentang">Tentang</a>
+        <a href="#hobi">Hobi</a>
+        <a href="#minat">Minat</a>
+        <a href="#perjalanan">Perjalanan</a>
+        <a href="#bias">Bias</a>
+        <a href="#kontak">Kontak</a>
+
+    </div>
+
+</nav>
+
+    <!-- BERANDA -->
+    <section class="hero">
+
+        <div class="hero-background"></div>
+
+        <div class="hero-overlay"></div>
+
+        <div class="hero-content">
+
+            <div class="profile-photo">
+                <img src="img/profile.jpeg" alt="Foto Rasyisul Hubbi">
+            </div>
+
+            <p class="welcome">
+                WELCOME TO MY DOMAIN
+            </p>
+
+            <h1>Ryoiki Tenkai Jihi No Mizushi</h1>
+
+            <p class="description">
+                Sebuah domain expansion terkuat untuk tahu tentang salah satu kembaran yuji in real life
+            </p>
+
+            <div class="hero-buttons">
+
+    <a href="#tentang" class="button">
+        Kenali Rival Yuji
+    </a>
+
+    <a href="#kontak" class="button button-outline">
+        Hubungi Itadori Rill
+    </a>
+
+</div>
+        </div>
+
+    </section>
+
+
+    <!-- PERKENALAN DIRI -->
+<section id="tentang" class="section">
+
+    <div class="section-title">
+        <p>01 — ABOUT ME</p>
+        <h2>Perkenalan Diri</h2>
+    </div>
+
+    <div class="profile-card">
+
+        <div class="profile-item">
+            <span>Nama</span>
+            <strong>Rasyisul Hubbi</strong>
+        </div>
+
+        <div class="profile-item">
+            <span>Jenis Kelamin</span>
+            <strong>Pria Sejati</strong>
+        </div>
+
+        <div class="profile-item">
+            <span>Tempat, Tanggal Lahir</span>
+            <strong>Surabaya, 06 Juli 2007</strong>
+        </div>
+
+        <div class="profile-item">
+            <span>Jurusan</span>
+            <strong>Teknik Informatika</strong>
+        </div>
+
+        <div class="profile-item">
+            <span>Status</span>
+            <strong>Single Era</strong>
+        </div>
+
+        <div class="profile-item">
+            <span>Keahlian</span>
+            <strong>
+                Cepat beradaptasi semua hal
+            </strong>
+        </div>
+
+        <div class="profile-item profile-wide">
+            <span>Kegiatan Sekarang</span>
+            <strong>
+                Kuliah, Kerja, Mencintai Dia
+            </strong>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- HOBI -->
+<section id="hobi" class="section">
+
+    <div class="section-title">
+        <p>02 — HOBBIES</p>
+        <h2>Hobi</h2>
+    </div>
+
+    <div class="interest-container">
+
+        <!-- KOMIK -->
+        <div class="interest-card hobby-card" onclick="toggleHobby(this)">
+            <div class="icon">📚</div>
+            <h3>Baca Komik</h3>
+            <p>Menikmati berbagai cerita melalui komik.</p>
+
+            <div class="favorite-list">
+                <strong>Komik Favorit</strong>
+                <ul>
+                    <li>Kill The Hero</li>
+                    <li>Solo Leveling</li>
+                    <li>Return of The 8th Class Magician</li>
+                    <li>The Crazy  Genius Composer Returns</li>
+                    <li>Mercenary Enrollment</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- GAME -->
+        <div class="interest-card hobby-card" onclick="toggleHobby(this)">
+            <div class="icon">🎮</div>
+            <h3>Bermain Game</h3>
+            <p>Beradaptasi dengan berbagai game.</p>
+
+            <div class="favorite-list">
+                <strong>Game Favorit</strong>
+                <ul>
+                    <li>Resident Evil 3</li>
+                    <li>Mobile Legends</li>
+                    <li>Subnautica</li>
+                    <li>The Witcher 3</li>
+                    <li>Detroit: Become Human</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- ANIME -->
+        <div class="interest-card hobby-card" onclick="toggleHobby(this)">
+            <div class="icon">🎬</div>
+            <h3>Nonton Anime</h3>
+            <p>Menikmati cerita, karakter, dan dunia anime.</p>
+
+            <div class="favorite-list">
+                <strong>Anime Favorit</strong>
+                <ul>
+                    <li>Natsume Yuujinchou</li>
+                    <li>Jujutsu Kaisen</li>
+                    <li>Dr. Stone</li>
+                    <li>Blue Lock</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- MUSIK -->
+        <div class="interest-card hobby-card" onclick="toggleHobby(this)">
+            <div class="icon">🎵</div>
+            <h3>Mendengarkan Musik</h3>
+            <p>Menikmati musik untuk menemani berbagai aktivitas.</p>
+
+            <div class="favorite-list">
+                <strong>Musik Favorit</strong>
+                <ul>
+                    <li>Sesi Potret - Ari Lesmana</li>
+                    <li>Shape of My Heart - Backstreet Boys</li>
+                    <li>BANGBANG - Ive</li>
+                    <li>I am The Best - 2NE1</li>
+                </ul>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- MINAT -->
+<section id="minat" class="section">
+
+    <div class="section-title">
+        <p>03 — INTERESTS</p>
+        <h2>Minat</h2>
+    </div>
+
+    <div class="interest-container">
+
+        <div class="interest-card">
+            <div class="icon">✍️</div>
+            <h3>Menulis Novel</h3>
+            <p>Membuat cerita dan dunia dari imajinasi sendiri.</p>
+        </div>
+
+        <div class="interest-card">
+            <div class="icon">🎨</div>
+            <h3>Menggambar</h3>
+            <p>Mengekspresikan ide melalui gambar.</p>
+        </div>
+
+        <div class="interest-card special-interest">
+            <div class="icon">❤️</div>
+            <h3>Menunggu Cewek UNM Itu</h3>
+            <p>Entah sampai kapan, tapi masih menunggu.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- KOTA YANG PERNAH DIKUNJUNGI -->
+<section id="perjalanan" class="section cities">
+
+    <div class="section-title">
+        <p>04 — JOURNEY</p>
+        <h2>Kota yang Pernah Dikunjungi</h2>
+    </div>
+
+
+    <!-- MALANG -->
+<div class="city-place">
+
+    <h3 class="city-name">Malang</h3>
+
+    <p class="city-description">
+        Kota di Jawa Timur yang terkenal dengan udara sejuk,
+        suasana pegunungan, dan berbagai tempat wisata.
+    </p>
+
+    <div class="city-slider">
+
+        <img src="img/malang-1.jpeg" alt="Malang 1" loading="lazy">
+        <img src="img/malang-2.jpeg" alt="Malang 2" loading="lazy">
+        <img src="img/malang-3.jpeg" alt="Malang 3" loading="lazy">
+
+    </div>
+
+</div>
+
+
+    <!-- YOGYAKARTA -->
+<div class="city-place">
+
+    <h3 class="city-name">Yogyakarta</h3>
+
+    <p class="city-description">
+        Kota yang identik dengan budaya Jawa, sejarah,
+        kuliner, dan suasana kota yang khas.
+    </p>
+
+    <div class="city-slider">
+
+        <img src="img/yogyakarta-1.jpeg" alt="Yogyakarta 1" loading="lazy">
+        <img src="img/yogyakarta-2.jpeg" alt="Yogyakarta 2" loading="lazy">
+        <img src="img/yogyakarta-3.jpeg" alt="Yogyakarta 3" loading="lazy">
+
+    </div>
+
+</div>
+
+
+    <!-- BALI -->
+<div class="city-place">
+
+    <h3 class="city-name">Bali</h3>
+
+    <p class="city-description">
+        Pulau yang terkenal dengan pantai, budaya,
+        pemandangan alam, dan berbagai destinasi wisata.
+    </p>
+
+    <div class="city-slider">
+
+        <img src="img/bali-1.jpeg" alt="Bali 1" loading="lazy">
+        <img src="img/bali-2.jpeg" alt="Bali 2" loading="lazy">
+        <img src="img/bali-3.jpeg" alt="Bali 3" loading="lazy">
+
+    </div>
+
+</div>
+
+
+    <!-- MOJOKERTO -->
+<div class="city-place">
+
+    <h3 class="city-name">Mojokerto</h3>
+
+    <p class="city-description">
+        Kota dan wilayah di Jawa Timur yang memiliki
+        banyak peninggalan sejarah dan budaya.
+    </p>
+
+    <div class="city-slider">
+
+        <img src="img/mojokerto-1.jpeg" alt="Mojokerto 1" loading="lazy">
+        <img src="img/mojokerto-2.jpeg" alt="Mojokerto 2" loading="lazy">
+        <img src="img/mojokerto-3.jpeg" alt="Mojokerto 3" loading="lazy">
+
+    </div>
+
+</div>
+
+
+    <!-- BLITAR -->
+<div class="city-place">
+
+    <h3 class="city-name">Blitar</h3>
+
+    <p class="city-description">
+        Kota di Jawa Timur yang dikenal dengan sejarah,
+        budaya, dan berbagai tempat bersejarah.
+    </p>
+
+    <div class="city-slider">
+
+        <img src="img/blitar-1.jpeg" alt="Blitar 1" loading="lazy" >
+        <img src="img/blitar-2.jpeg" alt="Blitar 2" loading="lazy">
+        <img src="img/blitar-3.jpeg" alt="Blitar 3" loading="lazy">
+
+    </div>
+
+</div>
+
+</section>
+
+<!-- BIAS -->
+<section id="bias" class="section bias-section">
+
+    <div class="section-title">
+        <p>05 — MY BIAS</p>
+        <h2>MBG</h2>
+    </div>
+
+    <p class="bias-intro">
+        My Bini Gwehh 
+    </p>
+
+    <div class="bias-container">
+
+        <!-- STELLA -->
+        <div class="bias-card">
+            <div class="bias-photo">
+                <img src="img/stella.jpeg" alt="Stella" loading="lazy">
+            </div>
+
+            <div class="bias-info">
+                <h3>Stella</h3>
+                <p>Hearts2Hearts</p>
+            </div>
+        </div>
+
+
+        <!-- LIZ -->
+        <div class="bias-card">
+            <div class="bias-photo">
+                <img src="img/liz.jpeg" alt="Liz" loading="lazy">
+            </div>
+
+            <div class="bias-info">
+                <h3>Liz</h3>
+                <p>IVE</p>
+            </div>
+        </div>
+
+
+        <!-- LEESEO -->
+        <div class="bias-card">
+            <div class="bias-photo">
+                <img src="img/leeseo.jpeg" alt="Leeseo" loading="lazy">
+            </div>
+
+            <div class="bias-info">
+                <h3>Leeseo</h3>
+                <p>IVE</p>
+            </div>
+        </div>
+
+
+        <!-- JIWOO -->
+        <div class="bias-card">
+            <div class="bias-photo">
+                <img src="img/jiwoo.jpeg" alt="Jiwoo" loading="lazy">
+            </div>
+
+            <div class="bias-info">
+                <h3>Jiwoo</h3>
+                <p>Hearts2Hearts</p>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- CONTACT -->
+<section id="kontak" class="section contact-section">
+
+    <div class="section-title">
+        <p>06 — CONTACT</p>
+        <h2>Temukan Aku</h2>
+    </div>
+
+    <div class="contact-container">
+
+        <a href="https://instagram.com/rasylenr"
+           target="_blank"
+           class="contact-card">
+
+            <div class="contact-icon">📷</div>
+
+            <div>
+                <h3>Instagram</h3>
+                <p>@rasylenr</p>
+            </div>
+
+        </a>
+
+
+        <a href="https://wa.me/62895397103955"
+           target="_blank"
+           class="contact-card">
+
+            <div class="contact-icon">💬</div>
+
+            <div>
+                <h3>WhatsApp</h3>
+                <p>0895397103955</p>
+            </div>
+
+        </a>
+
+
+        <a href="https://github.com/Natsume-lux/Website-Rasyisul"
+           target="_blank"
+           class="contact-card">
+
+            <div class="contact-icon">💻</div>
+
+            <div>
+                <h3>GitHub</h3>
+                <p>@Natsume-lux</p>
+            </div>
+
+        </a>
+
+
+    </div>
+
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+
+    <div class="footer-content">
+
+        <div class="footer-logo">
+            NATSUME.
+        </div>
+
+        <p>
+            Sebuah website kecil untuk mengenal
+            Sosok Asli Yuji Itadori in Real Life.
+        </p>
+
+        <div class="footer-line"></div>
+
+<div class="footer-links">
+
+    <a href="#tentang">Tentang</a>
+    <a href="#hobi">Hobi</a>
+    <a href="#minat">Minat</a>
+    <a href="#perjalanan">Perjalanan</a>
+    <a href="#bias">Bias</a>
+    <a href="#kontak">Kontak</a>
+
+</div>
+
+<span>
+    © 2026 Rasyisul Hubbi
+</span>
+
+    </div>
+
+</footer>
+
+<script>
+function toggleHobby(card) {
+    card.classList.toggle("active");
+}
+</script>
+
+<script>
+const sections = document.querySelectorAll(".section");
+
+sections.forEach((section) => {
+    section.classList.add("reveal");
+});
+
+const observer = new IntersectionObserver(
+    (entries) => {
+        entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+                entry.target.classList.add("show");
+            }
+        });
+    },
+    {
+        threshold: 0.15
+    }
+);
+
+sections.forEach((section) => {
+    observer.observe(section);
+});
+</script>
+
+
+<script>
+const navLinks = document.querySelectorAll(".nav-menu a");
+const navSections = document.querySelectorAll("section[id]");
+
+const navObserver = new IntersectionObserver(
+    (entries) => {
+        entries.forEach((entry) => {
+
+            if (entry.isIntersecting) {
+
+                navLinks.forEach((link) => {
+                    link.classList.remove("active");
+                });
+
+                const activeLink = document.querySelector(
+                    '.nav-menu a[href="#' + entry.target.id + '"]'
+                );
+
+                if (activeLink) {
+                    activeLink.classList.add("active");
+                }
+
+            }
+
+        });
+    },
+    {
+        rootMargin: "-35% 0px -55% 0px",
+        threshold: 0
+    }
+);
+
+navSections.forEach((section) => {
+    navObserver.observe(section);
+});
+</script>
+
+<script>
+window.addEventListener("scroll", () => {
+
+    const beranda = document.querySelector('.nav-menu a[href="#"]');
+
+    if (window.scrollY < 150) {
+
+        navLinks.forEach((link) => {
+            link.classList.remove("active");
+        });
+
+        beranda.classList.add("active");
+    }
+
+});
+</script>
+
+</body>
+</html>
